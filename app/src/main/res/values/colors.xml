@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="palette_coral">#FFADAD</color>
+    <color name="palette_peach">#FFD6A5</color>
+    <color name="palette_sand">#FDFFB6</color>
+    <color name="palette_lime">#CAFFBF</color>
+    <color name="palette_mint">#9BF6FF</color>
+    <color name="palette_sky">#A0C4FF</color>
+    <color name="palette_lavender">#BDB2FF</color>
+    <color name="palette_rose">#FFC6FF</color>
+    <color name="palette_cream">#FFFFDD</color>
+    <color name="palette_seafoam">#B8F2E6</color>
+    <color name="palette_ice">#C8E7FF</color>
+    <color name="palette_pink">#FFD3E0</color>
+    <color name="palette_lemon">#FFF1A8</color>
+    <color name="palette_apricot">#FFD0B5</color>
+    <color name="palette_sage">#DBEACB</color>
+    <color name="palette_lilac">#E1CBFA</color>
+
+    <array name="color_palette">
+        <item>@color/palette_coral</item>
+        <item>@color/palette_peach</item>
+        <item>@color/palette_sand</item>
+        <item>@color/palette_lime</item>
+        <item>@color/palette_mint</item>
+        <item>@color/palette_sky</item>
+        <item>@color/palette_lavender</item>
+        <item>@color/palette_rose</item>
+        <item>@color/palette_cream</item>
+        <item>@color/palette_seafoam</item>
+        <item>@color/palette_ice</item>
+        <item>@color/palette_pink</item>
+        <item>@color/palette_lemon</item>
+        <item>@color/palette_apricot</item>
+        <item>@color/palette_sage</item>
+        <item>@color/palette_lilac</item>
+    </array>
+</resources>
